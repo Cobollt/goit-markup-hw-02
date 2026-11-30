@@ -1,0 +1,27 @@
+.portfolio {
+    background-color: var(--white-background);
+}
+
+.portfolio .title {
+    color: var(--dark);
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 40px;
+    letter-spacing: 0.02em;
+}
+
+.portfolio .card {}
+
+.portfolio .card > .title {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 24px;
+    letter-spacing: 0.02em;
+}
+
+.portfolio .card .text {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0.02em;
+}
