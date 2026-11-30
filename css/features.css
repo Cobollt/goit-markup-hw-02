@@ -4,17 +4,17 @@
 
 .features .title {}
 
-.features .list > .title {
+.features .ul .list > .title {
     color: var(--dark);
     font-weight: 500;
     font-size: 20px;
-    height: 24px;
+    line-height: 1.2;
     letter-spacing: 0.02em;
 }
 
-.features .list .text {
+.features .ul .list .text {
     font-weight: 400;
     font-size: 16px;
-    height: 24px;
+    line-height: 1.5;
     letter-spacing: 0.02em;
 }

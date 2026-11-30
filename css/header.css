@@ -8,44 +8,43 @@
 
 .header .logo {
     text-decoration: none;
-    color: var(--text);
+    color: var(--dark);
     font-family: "raleway", sans-serif;
     font-weight: 700;
     font-size: 18px;
-    line-height: 24px;
+    line-height: 1.33;
     letter-spacing: 0.03em;
     text-transform: uppercase;
 }
 
 .header .logo:hover,
 .header .logo:focus {
-    color: var(--primary-brand);
-    text-decoration: underline;
+    color: var(--pressed-state);
 }
 
 .header .link {
     text-decoration: none;
-    color: var(--text);
+    color: var(--dark);
 }
 
 .header .nav .link {
     font-weight: 500;
     font-size: 16px;
-    line-height: 24px;
+    line-height: 1.5;
     letter-spacing: 0.02em;
 }
 
 .header .address .link {
     font-weight: 400;
     font-size: 16px;
-    line-height: 24px;
+    line-height: 1.5;
     letter-spacing: 0.02em;
     font-style: normal;
 }
 
 .header .link:hover,
 .header .link:focus {
-    color: var(--primary-brand);
+    color: var(--pressed-state);
     text-decoration: underline;
 }
 
