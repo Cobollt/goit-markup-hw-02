@@ -2,7 +2,7 @@
     background-color: var(--white-background);
 }
 
-.portfolio .title {
+.portfolio > .title {
     color: var(--dark);
     font-weight: 700;
     font-size: 36px;
