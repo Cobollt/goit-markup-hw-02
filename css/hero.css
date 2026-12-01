@@ -2,7 +2,7 @@
     background-color: var(--dark);
 }
 .hero .title {
-    color: var(--light);
+    color: var(--white-background);
     font-weight: 700;
     font-size: 56px;
     line-height: 1.07;
@@ -17,10 +17,10 @@
     letter-spacing: 0.04em;
     cursor: pointer;
     background-color: var(--primary-brand);
-    color: var(--light);
+    color: var(--white-background);
 }
 
 .hero .button:hover,
 .hero .button:focus {
-    color: var(--pressed-state);
+    background-color: var(--pressed-state);
 }
